@@ -1,0 +1,10 @@
+#Sat Jun 27 17:24:45 BRT 2026
+base.0=/home/luizdev/Currículo Dados/MyCash/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/home/luizdev/Currículo Dados/MyCash/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.2=/home/luizdev/Currículo Dados/MyCash/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=5/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex

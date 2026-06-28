@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyCash</string>
+
+    <string-array name="categories_array">
+        <item>Salário</item>
+        <item>Freelance</item>
+        <item>Investimentos</item>
+        <item>Outras receitas</item>
+        <item>Alimentação</item>
+        <item>Moradia</item>
+        <item>Transporte</item>
+        <item>Lazer</item>
+        <item>Saúde</item>
+        <item>Educação</item>
+        <item>Outras despesas</item>
+    </string-array>
+</resources>

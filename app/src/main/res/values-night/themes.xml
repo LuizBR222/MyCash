@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.MyCash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#90CAF9</item>
+        <item name="colorPrimaryVariant">#BBDEFB</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">#69F0AE</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">#EEEEEE</item>
+    </style>
+
+    <style name="Theme.MyCash.NoActionBar" parent="Theme.MyCash">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
